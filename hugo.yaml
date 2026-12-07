@@ -1,0 +1,26 @@
+baseURL: "https://moisesmunoz.me/"
+languageCode: "en-us"
+title: "Moisés Muñoz"
+theme: ["PaperMod"]
+
+params:
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowRssButtonInSectionTermList: true
+  comments: true
+
+menu:
+  main:
+    - name: Posts
+      url: /posts/
+      weight: 10
+    - name: About
+      url: /about/
+      weight: 20
+    - name: RSS
+      url: /index.xml
+      weight: 30
+
+caches:
+  images:
+    dir: :cacheDir/images

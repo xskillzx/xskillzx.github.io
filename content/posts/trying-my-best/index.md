@@ -1,6 +1,6 @@
 ---
 date: '2026-12-13T14:56:54-08:00'
-draft: true
+draft: false
 title: 'Trying My Best'
 ---
 

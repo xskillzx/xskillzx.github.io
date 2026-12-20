@@ -1,6 +1,6 @@
 ---
 date: '2026-12-17T14:22:35-08:00'
-draft: true
+draft: false
 title: 'White Washing'
 ---
 

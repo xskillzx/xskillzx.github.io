@@ -4,7 +4,7 @@ draft: false
 comments: false
 ---
 
-Hi, I'm Moises.
+Hi, I'm Moisés.
 
 I'm a 42-year-old living in San Francisco who has taken a pretty winding road to get here. Over the years, I spent several years teaching English in Honduras, worked my way from QA into software engineering, and mentored other engineers along the way. These days, I'm back in school studying psychology, with an eye toward neuroscience and understanding how people actually work.
 

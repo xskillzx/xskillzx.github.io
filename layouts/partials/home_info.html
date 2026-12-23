@@ -1,0 +1,17 @@
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+  <div class="home-info-wrapper">
+    {{- with .ImageUrl }}
+    <img class="home-info-avatar" src="{{ . | relURL }}" alt="{{ site.Title }}" width="110" height="110">
+    {{- end }}
+    <div class="home-info-text">
+      <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+      </header>
+      <div class="entry-content">
+        {{ .Content | markdownify }}
+      </div>
+    </div>
+  </div>
+</article>
+{{- end -}}

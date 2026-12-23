@@ -4,10 +4,21 @@ title: "Moisés Muñoz"
 theme: ["PaperMod"]
 
 params:
-  ShowReadingTime: true
-  ShowPostNavLinks: true
-  ShowRssButtonInSectionTermList: true
+  assets:
+    favicon: "/icon-m.png"
+    favicon16x16: "/icon-m.png"
+    favicon32x32: "/icon-m.png"
+    apple_touch_icon: "/icon-m.png"
   comments: true
+  homeInfoParams:
+    Title: "Hi, I'm Moises."
+    ImageUrl: "/icon-avatar.png"
+    Content: "Welcome to my quiet corner of the internet—reflections, lessons from a winding road, and whatever I'm sitting with lately. [More about me](/about/)."
+  label:
+    text: "Moises Munoz"
+  ShowPostNavLinks: true
+  ShowReadingTime: true
+  ShowRssButtonInSectionTermList: true
 
 menu:
   main:

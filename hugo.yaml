@@ -10,10 +10,13 @@ params:
     favicon32x32: "/icon-m.png"
     apple_touch_icon: "/icon-m.png"
   comments: true
+  description: "Reflections, lessons from a winding road, and quiet thoughts from Moises Munoz."
   homeInfoParams:
     Title: "Hi, I'm Moises."
     ImageUrl: "/icon-avatar.png"
     Content: "Welcome to my quiet corner of the internet—reflections, lessons from a winding road, and whatever I'm sitting with lately. [More about me](/about/)."
+  images:
+    - "/icon-avatar.png"
   label:
     text: "Moises Munoz"
   ShowPostNavLinks: true

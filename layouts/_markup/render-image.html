@@ -1,0 +1,27 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $src := $u.String -}}
+{{- $width := "" -}}
+{{- $height := "" -}}
+
+{{- if not $u.IsAbs -}}
+  {{- $path := strings.TrimPrefix "./" $u.Path -}}
+  {{- $img := or (.PageInner.Resources.Get $path) (resources.Get (strings.TrimPrefix "/" $path)) -}}
+  {{- with $img -}}
+    {{- if and (reflect.IsImageResourceProcessable .) (ne .MediaType.SubType "gif") -}}
+      {{- $processed := .Filter images.AutoOrient -}}
+      {{- if gt $processed.Width 1600 -}}
+        {{- $processed = $processed.Process "resize 1600x q85" -}}
+      {{- end -}}
+      {{- $src = $processed.RelPermalink -}}
+      {{- $width = $processed.Width -}}
+      {{- $height = $processed.Height -}}
+    {{- else -}}
+      {{- $src = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<img src="{{ $src | safeURL }}"
+  {{- with .PlainText }} alt="{{ . }}"{{ end -}}
+  {{- with .Title }} title="{{ . }}"{{ end -}}
+  {{- if and $width $height }} width="{{ $width }}" height="{{ $height }}"{{ end -}}
+  loading="lazy" decoding="async">

@@ -1,7 +1,8 @@
 ---
-title: "About"
-draft: false
 comments: false
+draft: false
+hiddenInRss: true
+title: "About"
 ---
 
 Hi, I'm Moisés.

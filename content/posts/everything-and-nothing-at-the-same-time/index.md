@@ -1,6 +1,6 @@
 ---
 title: Everything and Nothing at the Same Time
-date: 2026-12-25
+date: 2026-12-24
 draft: false
 ---
 I'm feeling very contemplative today. In some ways, I don't know why, but in one way, I can understand that the morning spark of that first blog reply led to where I'm at right now, what I'm feeling right now. Right now, I'm parked at the top of a parking garage and just, as I like to do, reclined in my car seat, looking outside at the clouds, at life going on, and just contemplating, reflecting, wondering.

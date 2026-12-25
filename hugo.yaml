@@ -3,6 +3,7 @@ locale: "en-us"
 title: "Moisés Muñoz"
 theme: ["PaperMod"]
 
+timeZone: "America/Los_Angeles"
 params:
   assets:
     favicon: "/icon-m.png"

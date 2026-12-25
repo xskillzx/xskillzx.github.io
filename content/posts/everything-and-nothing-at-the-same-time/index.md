@@ -1,0 +1,12 @@
+---
+title: Everything and Nothing at the Same Time
+date: 2026-12-25
+draft: false
+---
+I'm feeling very contemplative today. In some ways, I don't know why, but in one way, I can understand that the morning spark of that first blog reply led to where I'm at right now, what I'm feeling right now. Right now, I'm parked at the top of a parking garage and just, as I like to do, reclined in my car seat, looking outside at the clouds, at life going on, and just contemplating, reflecting, wondering.
+
+Lately, I've been saying this phrase in my mind, "I am everything and I am nothing at the same time." I don't really know where it came from and why I keep saying it. I guess it gives me a nice sensation of acknowledging that I'm knowledgeable. And yet, not only knowledgeable, but also that I've worn so many different hats, that I've lived so many different lives, that I can take on the capacity of whatever time and place and role is created or destined or needed, and also capable of being nothing and lost and curious and desperate and determined.
+
+This current chapter of my life has so much depth, yet also so much width, so much broad capacity of what it can be, where it can go, that it requires so much courage and openness. I am trying to step into it fully embracing who I am, and I also do it with trepidation, trying to be capable and alert of where I may overstep, where I may step on toes, because I do still want to step forward. I don't want to not move forward out of fear of stepping on toes or stepping too far ahead or stepping over things. It's okay. I just need to be ready and willing to acknowledge where a misstep happened.
+
+Even running short on sleep, there's a lot happening inside me. The thing pulling my curiosity the strongest right now is allowing myself to be myself. Fear has been such a strong driving force, I dare say it was a determining factor in how I've lived my life for most, if not all of it. And I'm giving myself permission to just be. It's not the expectation of okay, go succeed now or go fail now. It's just go be, just be, just do. And the curiosity is, I wonder what the result will be. I wonder what will happen. I wonder what emotions will come of it. I'm nervous and scared, but willing to be courageous for where this will all go. Just go be, just do. And that itself is going to inevitably be a net positive because every action makes me feel whole.
